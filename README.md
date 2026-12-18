@@ -22,6 +22,7 @@ All files are in [`assignment-1b/`](assignment-1b).
 | `ITHelpdesk_1B_V5.html` | HTML export of that notebook |
 | `ITHelpdesk_1B_V5_v1.ipynb` | Corrected copy to re-run: wording fixes, full B1 samples, the C1 table for all 3 prompts, benchmark settings |
 | `instruction_dataset.jsonl` | Final instruction dataset: 96 pairs, 78 train and 18 validation (seed 42) |
+| `review_done.csv` | The group's manual review of the 105 generated pairs: 37 kept, 59 fixed, 9 dropped (read in Part B1) |
 | `domain_corpus/*.txt` | Cleaned corpus from Part A, one file per guide (757 pages, 220,173 words) |
 | `source_pdfs/*.pdf` | The 6 source guides |
 | `screenshots/prayogshala_b2_qlora_loss.png` | Execution evidence: the notebook running on the BITS lab (Prayogshala), showing the Part B2 QLoRA config B loss curve |
@@ -33,7 +34,7 @@ All files are in [`assignment-1b/`](assignment-1b).
 The notebook was run on the BITS lab GPU (NVIDIA L40S, kernel "Python (LLM venv)") with torch 2.5.1, transformers 4.46.3, peft 0.13.2, trl 0.12.1 and bitsandbytes 0.44.1. It also needs:
 
 - `labkit`, the lab's helper module (environment setup, model loading), which is not in this repository;
-- `review_done.csv` (the group's reviewed pairs) in the project folder, read in Part B1. It is kept as a [Google Sheet](https://docs.google.com/spreadsheets/d/1SWIQu6C2ztMsO2cY8iaSLB23ppQq4_hRIxdQXtYBBl8/edit?usp=sharing); download it as CSV (File > Download > Comma-separated values) and save it as `review_done.csv`.
+- `review_done.csv` (the group's reviewed pairs) in the project folder, read in Part B1. A copy is in `assignment-1b/review_done.csv`.
 
 The 4-bit (QLoRA and NF4) parts need an NVIDIA GPU.
 
