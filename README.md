@@ -20,7 +20,6 @@ All files are in [`assignment-1b/`](assignment-1b).
 |---|---|
 | `ITHelpdesk_1B_V5.ipynb` | Notebook as submitted, with outputs (Parts A to C) |
 | `ITHelpdesk_1B_V5.html` | HTML export of that notebook |
-| `ITHelpdesk_1B_V5_v1.ipynb` | Corrected copy to re-run: wording fixes, full B1 samples, the C1 table for all 3 prompts, benchmark settings |
 | `instruction_dataset.jsonl` | Final instruction dataset: 96 pairs, 78 train and 18 validation (seed 42) |
 | `review_done.csv` | The group's manual review of the 105 generated pairs: 37 kept, 59 fixed, 9 dropped (read in Part B1) |
 | `domain_corpus/*.txt` | Cleaned corpus from Part A, one file per guide (757 pages, 220,173 words) |
